@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MMI Receipts</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="MMI Receipts">
+<meta name="theme-color" content="#0A1830">
+<style>
+  body { margin:0; font-family:system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background:#f4f6fa; color:#0A1830;
+         display:flex; min-height:100vh; align-items:center; justify-content:center; text-align:center; }
+  img { width:140px; height:140px; object-fit:contain; border-radius:31px; }
+  h1 { font-size:22px; margin:16px 0 20px; }
+  a.btn { display:inline-block; background:#0A1830; color:#fff; text-decoration:none; font-size:20px; padding:16px 28px; border-radius:12px; }
+  p { color:#5b6578; font-size:14px; max-width:320px; margin:18px auto 0; }
+</style>
+</head>
+<body>
+<main>
+  <img src="icon-512.png" alt="MMI">
+  <h1>MMI Receipts</h1>
+  <a class="btn" id="go" href="https://script.google.com/macros/s/AKfycbyGluHP1HHxBBzu9Ygcn2kLwv13tgItYQyvUXpCyleeBGBqXLTTIjChv3QU7Q9gvdiF/exec">Open MMI Receipts</a>
+  <p>To put this on the home screen: Chrome menu (three dots) then "Add to Home screen", then "Install". On iPhone: Share then "Add to Home Screen".</p>
+</main>
+<script>
+  // Opened from the home screen icon (start_url adds ?go=1): go straight to the app.
+  if (/[?&]go=1/.test(location.search)) location.replace(document.getElementById('go').href);
+</script>
+</body>
+</html>
